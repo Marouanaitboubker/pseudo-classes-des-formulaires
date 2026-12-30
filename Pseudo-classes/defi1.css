@@ -1,0 +1,17 @@
+input:checked {
+  outline: 3px solid orange;
+}
+input:optional {
+  border: 3px solid #0b6fbf;
+}
+input:required {
+  border: 3px solid red;
+}
+input:read-only {
+  background-color: #dddd;
+}
+input:out-of-range {
+  background-color: #ffcccc;
+  color: red;
+  font-weight: bold;
+}

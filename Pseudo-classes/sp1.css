@@ -1,0 +1,46 @@
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+input:required {
+  border: 2px solid #e74c3c;
+  background-color: #fff8f8;
+}
+
+input:optional {
+  border: 2px solid #0b6fbf;
+}
+input:read-only {
+  background-color: #e9ecef;
+  color: #495057;
+  border-style: dashed;
+  cursor: not-allowed;
+}
+
+input:disabled {
+  background-color: #d6d8db;
+  color: #6c757d;
+  border-color: #adb5bd;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+input:invalid {
+  border-color: #c0392b;
+  box-shadow: 0 0 0 2px rgba(192, 57, 43, 0.2);
+}
+
+input:valid:not([type="checkbox"]) {
+  border-color: #2ecc71;
+  background-color: #f4fbf7;
+}
+input[type="number"]:out-of-range {
+  background-color: #ffcccc;
+  color: #900;
+  border: 3px solid #e74c3c;
+  font-weight: bold;
+}
+input[type="checkbox"]:checked {
+  outline: 3px solid green;
+  outline-offset: 2px;
+  accent-color: yellow;
+}
